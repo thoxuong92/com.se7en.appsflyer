@@ -1,5 +1,5 @@
-﻿<linker>
-  <assembly fullname="AppsFlyer" preserve="all"/>
-  <assembly fullname="AppsFlyerSDK" preserve="all"/>
-  <assembly fullname="Unity.AppsFlyer" preserve="all"/>
+<linker>
+  <assembly fullname="AppsFlyer" ignoreIfMissing="1" preserve="all"/>
+  <assembly fullname="AppsFlyerSDK" ignoreIfMissing="1" preserve="all"/>
+  <assembly fullname="Unity.AppsFlyer" ignoreIfMissing="1" preserve="all"/>
 </linker>
