@@ -31,7 +31,7 @@ Package module tích hợp giải pháp phân bổ người dùng (**Attribution
 2. Nhấn vào dấu **`+`** (góc trên bên trái) > chọn **Add package from git URL...**
 3. Nhập:
    ```text
-   https://github.com/thoxuong92/com.unity.appsflyer.git
+   https://github.com/thoxuong92/com.se7en.appsflyer.git
    ```
 
 ### Cách 2: Qua file `Packages/manifest.json`
@@ -39,8 +39,8 @@ Thêm dependency trỏ tới kho lưu trữ GitHub:
 ```json
 {
   "dependencies": {
-    "com.se7en.core": "https://github.com/thoxuong92/com.unity.core.git",
-    "com.se7en.appsflyer": "https://github.com/thoxuong92/com.unity.appsflyer.git"
+    "com.se7en.core": "https://github.com/thoxuong92/com.se7en.core.git",
+    "com.se7en.appsflyer": "https://github.com/thoxuong92/com.se7en.appsflyer.git"
   }
 }
 ```
@@ -69,4 +69,4 @@ AnalyticsService.LogEvent("af_purchase", new Dictionary<string, object>
 
 ## 👨‍💻 Tác Giả & Bản Quyền
 - **Tác giả**: **joukyuu**
-- **Repository**: [thoxuong92/com.unity.appsflyer](https://github.com/thoxuong92/com.unity.appsflyer.git)
+- **Repository**: [thoxuong92/com.se7en.appsflyer](https://github.com/thoxuong92/com.se7en.appsflyer.git)
