@@ -1,6 +1,6 @@
 {
   "name": "com.se7en.appsflyer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Unity AppsFlyer Service",
   "description": "AppsFlyer Attribution, In-App Analytics & Impression-Level Ad Revenue Tracking for Unity Core Framework.",
   "unity": "2021.3",
