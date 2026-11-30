@@ -1,6 +1,6 @@
 {
   "name": "com.se7en.appsflyer",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "displayName": "Unity AppsFlyer Service",
   "description": "AppsFlyer Attribution, In-App Analytics & Impression-Level Ad Revenue Tracking for Unity Core Framework.",
   "unity": "2021.3",
@@ -14,7 +14,7 @@
     "deep-link"
   ],
   "author": {
-    "name": "joukyuu",
+    "name": "SE7EN",
     "url": "https://github.com/thoxuong92"
   },
   "repository": {

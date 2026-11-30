@@ -2,6 +2,10 @@
 
 All notable changes to this package will be documented in this file.
 
+## [1.0.5] - 2026-11-30
+### Changed
+- `author.name` is now `SE7EN` (was `joukyuu`), so Unity Package Manager lists the package under "Packages - SE7EN".
+
 ## [1.0.4] - 2026-11-30
 ### Changed
 - Updated the bundled AppsFlyer Unity plugin from 6.16.21 to 6.17.1 (native Android SDK 6.17.0, iOS SDK 6.17.1). See the [AppsFlyer changelog](https://github.com/AppsFlyerSDK/appsflyer-unity-plugin/blob/master/CHANGELOG.md).
