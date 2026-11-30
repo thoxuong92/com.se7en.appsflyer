@@ -1,5 +1,5 @@
 {
-  "name": "com.unity.appsflyer",
+  "name": "com.se7en.appsflyer",
   "version": "1.0.0",
   "displayName": "Unity AppsFlyer Service",
   "description": "AppsFlyer Attribution, In-App Analytics & Impression-Level Ad Revenue Tracking for Unity Core Framework.",
@@ -22,6 +22,6 @@
     "url": "https://github.com/thoxuong92/com.unity.appsflyer.git"
   },
   "dependencies": {
-    "com.unity.core": "1.0.0"
+    "com.se7en.core": "1.0.0"
   }
 }
