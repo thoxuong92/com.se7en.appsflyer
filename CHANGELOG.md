@@ -2,6 +2,14 @@
 
 All notable changes to this package will be documented in this file.
 
+## [1.0.4] - 2026-11-30
+### Changed
+- Updated the bundled AppsFlyer Unity plugin from 6.16.21 to 6.17.1 (native Android SDK 6.17.0, iOS SDK 6.17.1). See the [AppsFlyer changelog](https://github.com/AppsFlyerSDK/appsflyer-unity-plugin/blob/master/CHANGELOG.md).
+- The plugin now includes the AppsFlyer Purchase Connector (`AppsFlyerPurchaseConnector`), and its dependencies (`com.appsflyer:purchase-connector:2.1.0` on Android, the `PurchaseConnector` pod on iOS) are resolved by EDM4U.
+
+### Fixed
+- `SDK/AppsFlyer/package.json` reported the plugin as 6.16.2 although the code was 6.16.21; it now matches the bundled plugin.
+
 ## [1.0.3] - 2026-11-30
 ### Fixed
 - Removed the orphan `SDK/AppsFlyer/Windows/AppsFlyerLib.pdb.meta` (the `.pdb` is excluded by `.gitignore`), which made Unity warn "A meta data file (.meta) exists but its asset ... can't be found".
