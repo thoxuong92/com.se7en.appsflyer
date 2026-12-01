@@ -19,8 +19,9 @@ Package module tích hợp giải pháp phân bổ người dùng (**Attribution
    - Menu: **`Unity Core > AppsFlyer > Setup & Configuration`**.
    - Quản lý và lưu `DevKey`, `AppID` (iOS) vào `Assets/Resources/Info.json`.
 
-4. **IL2CPP Stripping Safe**:
-   - Kèm file `link.xml` bảo vệ các symbol của AppsFlyer SDK khỏi bị strip khi build release với Managed Stripping Level = High.
+4. **Không bị loại khi build (managed stripping)**:
+   - Assembly `Unity.AppsFlyer` được đánh dấu `[assembly: AlwaysLinkAssembly]`, nên provider vẫn tự đăng ký trên thiết bị dù không code nào của game tham chiếu tới nó (từ bản 1.0.6; các bản trước bị Unity loại khỏi bản build).
+   - File `link.xml` trong package không được Unity dùng. Nếu build với Managed Stripping Level = High mà thiếu symbol của AppsFlyer SDK, chép nội dung file đó vào một `link.xml` trong `Assets/`.
 
 ---
 
